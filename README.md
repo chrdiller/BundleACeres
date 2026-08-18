@@ -1,5 +1,7 @@
+
+
 # BundleACeres - Structure from Motion using Bundle Adjustment with the Ceres Solver
-This is an implementation of Bundle Adjustment with the Ceres Solver as optimizer. It matches a chain of incoming RGB images using ORB keypoints and BRISK descriptors in order to find 3D points. The Ceres Solver is then used to jointly solve for the locations of 3D points and camera poses of the frames. Ground-truth information about depth and camera poses is used for the first chain of frames in order to provide a usable initialization. The implementation utilizes the follwing dependencies and is written in modern C++14.
+This is an implementation of Bundle Adjustment with the Ceres Solver as optimizer. It matches a chain of incoming RGB images using ORB keypoints and BRISK descriptors in order to find 3D points. The Ceres Solver is then used to jointly solve for the locations of 3D points and camera poses of the frames. Ground-truth information about depth and camera poses is used for the first chain of frames in order to provide a usable initialization. The implementation utilizes the following dependencies and is written in modern C++14.
 
 ## Dependencies
 * **Eigen3** for geometry operations
